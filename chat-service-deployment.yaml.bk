@@ -1,0 +1,37 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: ittichat
+  namespace: itti
+  labels:
+    app: ittichat
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: ittichat
+  template:
+    metadata:
+      labels:
+        app: ittichat
+    spec:
+      containers:
+      - name: ittichat
+        image: gru.ocir.io/grv3yorovkey/repo/chat-service:latest
+        imagePullPolicy: Always
+        ports:
+        - containerPort: 8081
+
+        # ===============================
+        # Resources for Autoscaling
+        # ===============================
+        resources:
+          requests:
+            cpu: "200m"
+            memory: "256Mi"
+          limits:
+            cpu: "500m"
+            memory: "512Mi"
+
+      imagePullSecrets:
+      - name: ocir

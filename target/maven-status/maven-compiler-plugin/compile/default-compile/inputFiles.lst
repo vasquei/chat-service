@@ -1,0 +1,7 @@
+/home/opc/itti-demos/itti-specific-requirements/AutoScaling/managed-nodes/chat-service/src/main/java/com/retail/chatservice/ChatServiceApplication.java
+/home/opc/itti-demos/itti-specific-requirements/AutoScaling/managed-nodes/chat-service/src/main/java/com/retail/chatservice/controller/ChatController.java
+/home/opc/itti-demos/itti-specific-requirements/AutoScaling/managed-nodes/chat-service/src/main/java/com/retail/chatservice/controller/ChatPageController.java
+/home/opc/itti-demos/itti-specific-requirements/AutoScaling/managed-nodes/chat-service/src/main/java/com/retail/chatservice/model/ChatMessage.java
+/home/opc/itti-demos/itti-specific-requirements/AutoScaling/managed-nodes/chat-service/src/main/java/com/retail/chatservice/model/ChatMessageRequest.java
+/home/opc/itti-demos/itti-specific-requirements/AutoScaling/managed-nodes/chat-service/src/main/java/com/retail/chatservice/model/ChatMessageResponse.java
+/home/opc/itti-demos/itti-specific-requirements/AutoScaling/managed-nodes/chat-service/src/main/java/com/retail/chatservice/service/ChatService.java

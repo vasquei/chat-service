@@ -1,0 +1,7 @@
+com/retail/chatservice/model/ChatMessage.class
+com/retail/chatservice/ChatServiceApplication.class
+com/retail/chatservice/model/ChatMessageRequest.class
+com/retail/chatservice/controller/ChatController.class
+com/retail/chatservice/controller/ChatPageController.class
+com/retail/chatservice/model/ChatMessageResponse.class
+com/retail/chatservice/service/ChatService.class
