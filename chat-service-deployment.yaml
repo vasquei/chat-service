@@ -16,15 +16,15 @@ spec:
         app: ittichat
     spec:
       #nodeSelector:
-      #  name: itti-apps-nodepool 
-      tolerations:
-        - key: "oci.oraclecloud.com/oke-is-preemptible"
-          value: "present"
-          effect: "NoSchedule"
+      #  name: itti-apps-nodepool
+      #tolerations:
+      #  - key: "oci.oraclecloud.com/oke-is-preemptible"
+      #    value: "present"
+      #    effect: "NoSchedule"
 
       containers:
       - name: ittichat
-        image: gru.ocir.io/gry3ikxpsjou/repo/chat-service:latest
+        image: gru.ocir.io/gry3ikxpsjou/test/chat:latest
         imagePullPolicy: Always
         ports:
         - containerPort: 8081
@@ -40,5 +40,5 @@ spec:
             cpu: "500m"
             memory: "512Mi"
 
-      imagePullSecrets:
-      - name: ocir
+      #imagePullSecrets:
+      # - name: ocir
