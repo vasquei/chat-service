@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
       - name: ittichat
-        image: gru.ocir.io/grv3yorovkey/repo/chat-service:latest
+        image: gru.ocir.io/gry3ikxpsjou/repo/chat-service:latest
         imagePullPolicy: Always
         ports:
         - containerPort: 8081
